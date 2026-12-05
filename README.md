@@ -1,6 +1,6 @@
 # datasystems.kairoscc.io
 
-The **Kairos Data Systems** store: the Universal Lakehouse Factory, sold through Paddle by Kairos Consulting Collective, LLC. Served by GitHub Pages. The company site (kairoscc.io) lives in `kairos-cc/kairos-data-systems-web`.
+The **Kairos Data Systems** store: the Universal Lakehouse Factory, sold through Paddle by Kairos Consulting Collective, LLC. Served by GitHub Pages. The company site (kairoscc.io) lives in `kairos-cc/kairocc-web`. The product repo buyers are invited to is `kairos-cc/kds-lakehouse-small-team` (read-only).
 
 ## Pages
 | Path | Page |
